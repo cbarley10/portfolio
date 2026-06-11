@@ -2,7 +2,7 @@ const CARDS = [
   {
     emoji: '🐕',
     title: 'Bailey',
-    body: "My dog and the real boss of the household. She runs morning-walk standup, reviews all my pottery from a safe distance, and has never once missed a chance to greet another dog on the block.",
+    body: "My dog and the real boss of the household. She loves to hike and swim in the ocean in the summer, demands treats at all hours of the day, and has been my best friend since I adopted her in college. Good girl",
   },
   {
     emoji: '🏺',
@@ -18,12 +18,20 @@ const CARDS = [
   {
     emoji: '⚽',
     title: 'Arsenal & All Things New England',
-    body: "I'm a die-hard Arsenal supporter (Saturday mornings are sacred) and a lifelong New England sports fan: Pats, Sox, Celtics, Bruins. Yes, you can be both. No, I will not be taking questions.",
+    body: (
+      <>
+        I'm a die-hard Arsenal supporter and a lifelong New England sports fan: Pats, Sox, Celtics, and somtimes the Bruins, but I'm not a huge hockey fan to be fair.
+      </>
+    )
   },
   {
     emoji: '🚣',
     title: 'Retired D1 Coxswain',
-    body: 'I spent four years steering a Division 1 boat at GW. Still the best training I ever got for keeping eight stakeholders rowing in the same direction.',
+    body: (
+      <>
+        I spent four years steering a Division 1 boat at GW. Still the best training I ever got for keeping eight stakeholders rowing in the same direction. And can't believe I'm sharing this but you can <a href="https://www.youtube.com/watch?v=HtcVIWWf-Tk" target="_blank" rel="noopener noreferrer">listen to one of my races here</a>.
+      </>
+    ),
   },
 ]
 
