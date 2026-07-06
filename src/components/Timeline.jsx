@@ -199,7 +199,7 @@ export default function Timeline() {
     <section id="journey">
       <div className="wrap">
         <div className="section-kicker">The Journey</div>
-        <h2>From bumblebees to big shipping energy.</h2>
+        <h2>From bumblebees to shipping software.</h2>
         <p className="section-intro">
           No CS degree. No bootcamp-to-FAANG pipeline. Just a habit of finding the hardest
           technical problem in the room and refusing to let it stay unsolved. Click any
